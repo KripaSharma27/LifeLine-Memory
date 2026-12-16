@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="800dp"
+    android:viewportWidth="400"
+    android:viewportHeight="800">
+
+    <!-- Full rectangular sunset sky -->
+    <path
+        android:fillColor="#FFF1D9"
+        android:pathData="M0,0 H400 V410 H0 Z"/>
+
+    <path
+        android:fillColor="#FFB43B"
+        android:pathData="M0,0 H400 V300 C310,350 260,370 200,370 C130,370 65,340 0,300 Z"/>
+
+    <path
+        android:fillColor="#FF741F"
+        android:pathData="M0,0 H400 V220 C330,270 270,300 200,300 C125,300 65,270 0,220 Z"/>
+
+    <path
+        android:fillColor="#ED1C24"
+        android:pathData="M0,0 H400 V125 C330,170 270,195 200,195 C125,195 60,165 0,125 Z"/>
+
+    <!-- Sunrise glow -->
+    <path
+        android:fillColor="#FFFFD65A"
+        android:pathData="M100,355 A100,100 0,0 1,300,355 Z"/>
+
+    <!-- Blue landscape across full width -->
+    <path
+        android:fillColor="#1267B1"
+        android:pathData="M0,390 C70,390 125,425 190,430 C270,438 330,390 400,390 V800 H0 Z"/>
+
+    <path
+        android:fillColor="#0A477F"
+        android:pathData="M0,485 C75,435 140,450 205,480 C280,515 340,445 400,455 V800 H0 Z"/>
+
+    <path
+        android:fillColor="#031E49"
+        android:pathData="M0,570 C75,510 145,525 205,555 C275,590 335,530 400,535 V800 H0 Z"/>
+
+    <!-- Large cream heart outline, not enclosed in a circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF8E9"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M200,430 C175,405 65,335 65,265 C65,195 145,185 200,250 C255,185 335,195 335,265 C335,335 225,405 200,430 Z"/>
+
+    <!-- Winding road leading from horizon to bottom -->
+    <path
+        android:fillColor="#FFF8E9"
+        android:pathData="M140,800 C195,755 275,710 260,665 C250,635 175,620 135,595 C95,570 145,545 200,525 C240,510 240,495 195,480 C175,473 160,465 155,455 C195,465 245,480 240,500 C235,525 185,535 160,555 C130,580 195,600 240,625 C295,650 315,680 290,715 C265,750 215,775 190,800 Z"/>
+
+</vector>

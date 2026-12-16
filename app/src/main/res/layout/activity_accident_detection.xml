@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#031E49">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Accident Detection"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="55dp"
+        android:gravity="center"
+        android:text="🛡️"
+        android:textSize="76sp"
+        android:background="#1267B1"/>
+
+    <TextView
+        android:id="@+id/accidentStatusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:gravity="center"
+        android:text="Accident monitoring is stopped."
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"/>
+
+    <Button
+        android:id="@+id/startAccidentDetectionButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="32dp"
+        android:text="Start Monitoring"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#ED1C24"/>
+
+    <Button
+        android:id="@+id/stopAccidentDetectionButton"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="14dp"
+        android:text="Stop Monitoring"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1267B1"/>
+
+</LinearLayout>

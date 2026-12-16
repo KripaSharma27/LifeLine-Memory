@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#071B3A"
+    android:padding="24dp"
+    android:keepScreenOn="true">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EMERGENCY SOS"
+        android:textColor="#FFFFFF"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center"
+        android:text="Emergency contacts will be alerted when the countdown ends."
+        android:textColor="#D4DEEF"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/countdownText"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/sos_countdown_circle"
+        android:gravity="center"
+        android:text="15"
+        android:textColor="#FFFFFF"
+        android:textSize="64sp"
+        android:textStyle="bold"
+        android:importantForAccessibility="yes"
+        android:contentDescription="SOS countdown" />
+
+    <TextView
+        android:id="@+id/sosStatusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="SOS will activate shortly"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/cancelEmergencyButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="#FFFFFF"
+        android:text="Cancel Emergency"
+        android:textAllCaps="false"
+        android:textColor="#071B3A"
+        android:textSize="16sp"
+        android:importantForAccessibility="yes" />
+
+    <Button
+        android:id="@+id/sendSosNowButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#D52E48"
+        android:text="Send SOS Now"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:importantForAccessibility="yes" />
+
+</LinearLayout>
