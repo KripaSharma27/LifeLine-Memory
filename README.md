@@ -1,24 +1,17 @@
 # LifeLine Memory
 
-An Android personal safety and emergency response app built with Java and XML.
+An Android personal safety app I built in Java and XML to help during emergencies.
 
-## Features
-- User sign-up, login, medical profile, and up to five emergency contacts.
-- One-tap SOS that sends an SMS alert to emergency contacts and places an emergency call.
-- Voice SOS using Android speech recognition (listens in the background for keywords like "help" or "Lifeline").
-- "Find My Phone" voice trigger that rings the device at full volume.
-- Impact detection using the accelerometer.
-- Live location sharing via a Google Maps link.
+## What it does
+- Lets you sign up, log in, save a medical profile, and add up to 5 emergency contacts.
+- SOS button sends an SMS alert to your saved contacts and places an emergency call.
+- Uses Android speech recognition in the background to listen for words like "help" or "Lifeline" to trigger an alert.
+- Saying "find my phone" rings the device at full volume.
+- Detects sudden impacts using the phone's accelerometer.
+- Shares your live location as a Google Maps link.
 
-## Tech Stack
-- **Language:** Java
-- **UI:** XML layouts
-- **IDE / Platform:** Android Studio, Android SDK (Location Services, Sensors, Speech Recognition, SMS)
+## Built with
+Java, XML, Android Studio (Location Services, Sensors, Speech Recognition, SMS)
 
-## Screenshots
-<!-- Drag and drop 2–3 screenshots here -->
-
-## How to Run
-1. Clone or download this repository.
-2. Open the project folder in **Android Studio**.
-3. Let Gradle sync, connect an Android phone via USB (or start an emulator), and click **Run**.
+## How to run it
+Clone or download this repo, open the folder in Android Studio, let Gradle finish syncing, and run it on an Android phone or emulator.
